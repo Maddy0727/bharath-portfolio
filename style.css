@@ -1,0 +1,277 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080d19;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+    padding: 50px 20px;
+}
+
+h1 {
+    color: #00aaff;
+    font-size: 45px;
+    margin: 20px;
+}
+
+h2 {
+    color: white;
+    margin: 15px;
+}
+
+p {
+    color: #b8c5d6;
+    font-size: 18px;
+    margin: 20px;
+}
+
+img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #00aaff;
+    box-shadow: 0 0 25px #008cff;
+    margin-top: 25px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #101a2b;
+}
+
+.logo {
+    color: #00aaff;
+    font-size: 25px;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+ul li a:hover {
+    color: #00aaff;
+}
+
+#home {
+    padding-top: 60px;
+}
+
+#about {
+    padding: 70px 20px;
+    background: #101a2b;
+    margin-top: 60px;
+}
+
+#about h1 {
+    color: #00aaff;
+    font-size: 35px;
+}
+
+#about h2 {
+    color: white;
+    margin-top: 25px;
+}
+
+#about h3 {
+    color: #00aaff;
+    margin: 20px;
+}
+
+#about p {
+    color: #b8c5d6;
+    line-height: 1.8;
+}
+
+#skills {
+    padding: 60px 20px;
+    background: #080d19;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.skill-card {
+    background: #101a2b;
+    border: 1px solid #00aaff;
+    border-radius: 12px;
+    padding: 30px;
+    width: 200px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #008cff;
+}
+
+.skill-card h2 {
+    color: #00aaff;
+}
+
+.skill-card p {
+    color: white;
+}
+
+#projects {
+    padding: 70px 20px;
+    background: #101a2b;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.project-card {
+    width: 300px;
+    padding: 30px;
+    background: #080d19;
+    border: 1px solid #00aaff;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #008cff;
+}
+
+.project-card h2 {
+    color: #00aaff;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: white;
+    line-height: 1.6;
+}
+
+#contact {
+    padding: 70px 20px;
+    background: #080d19;
+}
+
+.contact-box {
+    background: #101a2b;
+    border: 1px solid #00aaff;
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+.contact-box h2 {
+    color: #00aaff;
+}
+
+.contact-box a {
+    color: #00aaff;
+    text-decoration: none;
+}
+
+footer {
+    background: #101a2b;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Smooth Scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navigation */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #home {
+        padding-top: 40px;
+    }
+
+    #home h1 {
+        font-size: 32px;
+    }
+
+    img {
+        max-width: 180px;
+        height: 180px;
+    }
+
+    .skill-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .project-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .contact-box {
+        width: 100%;
+    }
+}
+
+.resume-btn {
+    display: inline-block;
+    background: #00aaff;
+    color: white;
+    padding: 14px 25px;
+    margin-top: 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.resume-btn:hover {
+    background: #0077cc;
+    box-shadow: 0 0 20px #00aaff;
+}
